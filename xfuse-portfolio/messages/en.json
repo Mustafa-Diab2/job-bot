@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Transform Your Digital Vision",
+    "subtitle": "Into Reality",
+    "description": "We craft exceptional digital experiences through innovative web solutions, automation, and cutting-edge design.",
+    "cta": "Start Your Project",
+    "ctaSecondary": "View Our Work"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive solutions tailored to your business needs",
+    "ecommerce": {
+      "title": "E-Commerce Stores",
+      "description": "Full-featured online stores with secure payment gateways, inventory management, and seamless user experience."
+    },
+    "landing": {
+      "title": "Landing Pages",
+      "description": "High-converting landing pages designed to capture leads and drive conversions with stunning visuals."
+    },
+    "custom": {
+      "title": "Custom Websites",
+      "description": "Bespoke web solutions built from scratch to meet your unique business requirements and goals."
+    },
+    "automation": {
+      "title": "Automation",
+      "description": "Streamline your workflows with intelligent automation solutions that save time and increase efficiency."
+    },
+    "corporate": {
+      "title": "Corporate Websites",
+      "description": "Professional corporate websites that establish your brand presence and build trust with your audience."
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Showcasing excellence in every pixel",
+    "viewProject": "View Project",
+    "ecommerce1": {
+      "title": "LuxeStore",
+      "description": "Premium fashion e-commerce platform with AI-powered recommendations"
+    },
+    "ecommerce2": {
+      "title": "TechGear Hub",
+      "description": "Multi-vendor electronics marketplace with real-time inventory"
+    },
+    "landing1": {
+      "title": "FitPro Launch",
+      "description": "High-converting fitness app landing page with 45% conversion rate"
+    },
+    "landing2": {
+      "title": "CryptoVault",
+      "description": "Blockchain wallet landing page with interactive animations"
+    },
+    "custom1": {
+      "title": "HealthConnect",
+      "description": "Patient management system with telemedicine integration"
+    },
+    "custom2": {
+      "title": "EduPlatform",
+      "description": "Interactive learning management system with live streaming"
+    },
+    "automation1": {
+      "title": "AutoFlow CRM",
+      "description": "Customer relationship management with intelligent automation"
+    },
+    "automation2": {
+      "title": "DataSync Pro",
+      "description": "Multi-platform data synchronization and workflow automation"
+    },
+    "corporate1": {
+      "title": "Global Finance Corp",
+      "description": "Multinational financial services corporate website"
+    },
+    "corporate2": {
+      "title": "InnovateTech Solutions",
+      "description": "Technology consulting firm with interactive portfolio"
+    }
+  },
+  "about": {
+    "title": "About xfuse",
+    "subtitle": "Where innovation meets excellence",
+    "description": "xfuse is a leading digital agency specializing in creating powerful web solutions that drive business growth. With a team of expert developers and designers, we transform ideas into exceptional digital experiences.",
+    "stats": {
+      "projects": "Projects Completed",
+      "clients": "Happy Clients",
+      "experience": "Years Experience",
+      "satisfaction": "Client Satisfaction"
+    }
+  },
+  "contact": {
+    "title": "Let's Build Something Amazing",
+    "subtitle": "Get in touch with us today",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "info": {
+      "title": "Contact Information",
+      "email": "hello@xfuse.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Tech Street, Digital City"
+    }
+  },
+  "footer": {
+    "description": "Crafting digital excellence since 2020",
+    "rights": "All rights reserved."
+  }
+}
